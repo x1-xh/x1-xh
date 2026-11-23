@@ -18,7 +18,7 @@ A student who likes coding and gaming!
 - [`IIC26`](https://github.com/Boeing777-X9/IIC26) - _An explainable tele triage system for diabetic retinopathy. Built with nextjs fastapi and pytorch to give rural frontline workers offline resilient ai screening and grad cam biological evidence._ **(2 months ago)**
 - [`site-v1`](https://github.com/x1-xh/site-v1) - _My personal site using AstroJS._ **(2 months ago)**
 - [`purebox`](https://github.com/x1-xh/purebox) - _disposable emails for purelymail_ **(2 months ago)**
-- [`snapline`](https://github.com/x1-xh/snapline) - _a screenshot tool for zipline_ **(2 months ago)**
+- [`snapline`](https://github.com/x1-xh/snapline) - _a screenshot tool for zipline_ **(3 months ago)**
 - [`offline-mesh`](https://github.com/x1-xh/offline-mesh) - _a ble relay for sos_ **(3 months ago)**
 
 #### 📦 My most popular repos
