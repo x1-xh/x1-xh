@@ -12,6 +12,7 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
+- [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - __ **(today)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(1 month ago)**
 - [`cortex`](https://github.com/x1-xh/cortex) - _open-source runtime for autonomous AI workers_ **(1 month ago)**
 - [`Catalyst-rlbot`](https://github.com/x1-xh/Catalyst-rlbot) - _IEEE my goat_ **(1 month ago)**
@@ -19,7 +20,6 @@ A student who likes coding and gaming!
 - [`site-v1`](https://github.com/x1-xh/site-v1) - _My personal site using AstroJS._ **(2 months ago)**
 - [`purebox`](https://github.com/x1-xh/purebox) - _disposable emails for purelymail_ **(3 months ago)**
 - [`snapline`](https://github.com/x1-xh/snapline) - _a screenshot tool for zipline_ **(3 months ago)**
-- [`offline-mesh`](https://github.com/x1-xh/offline-mesh) - _a ble relay for sos_ **(3 months ago)**
 
 #### 📦 My most popular repos
 
