@@ -31,8 +31,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**feat: migrate database to Turso, remove Redis and Docker Compose**](https://github.com/clustralabs/kaelix/pull/5) on [`kaelix`](https://github.com/clustralabs/kaelix) **(1 month ago)**
-- [**feat: interactive agent chat and model portals in TUI**](https://github.com/x1-xh/cortex/pull/23) on [`cortex`](https://github.com/x1-xh/cortex) **(1 month ago)**
-- [**feat(runtime): live model providers, real-time token tracking, and autonomous CLI harness**](https://github.com/x1-xh/cortex/pull/18) on [`cortex`](https://github.com/x1-xh/cortex) **(1 month ago)**
+- [**fix(server): omit empty namespace and honor patternId in MeshSync resources summary**](https://github.com/x1-xh/meshery/pull/1) on [`meshery`](https://github.com/x1-xh/meshery) **(today)**
+- [**fix(server): scope MeshSync summary namespaces like kinds and labels**](https://github.com/meshery/meshery/pull/24998) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**Create param-mehta.md for team introduction**](https://github.com/meshery/meshery/pull/24996) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 
 
