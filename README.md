@@ -12,7 +12,7 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - __ **(2 days ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(1 month ago)**
 - [`cortex`](https://github.com/x1-xh/cortex) - _open-source runtime for autonomous AI workers_ **(1 month ago)**
@@ -31,8 +31,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
+- [**fix(mesheryctl): preserve fractional QPS in perf result output**](https://github.com/meshery/meshery/pull/25061) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(server): omit empty namespace and honor patternId in MeshSync resources summary**](https://github.com/x1-xh/meshery/pull/1) on [`meshery`](https://github.com/x1-xh/meshery) **(1 day ago)**
 - [**fix(server): scope MeshSync resources summary namespaces**](https://github.com/meshery/meshery/pull/24998) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**Create param-mehta.md for team introduction**](https://github.com/meshery/meshery/pull/24996) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
