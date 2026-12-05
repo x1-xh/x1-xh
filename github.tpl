@@ -6,12 +6,12 @@ A student who likes coding and gaming!
 <!-- SHOWCASE_END -->
 
 #### 🏗️ What I've been working on
-{{range recentContributions 8}}
+{{range recentContributions 5}}
 - [`{{.Repo.Name}}`]({{.Repo.URL}}) - _{{.Repo.Description}}_ **({{humanize .OccurredAt}})**
 {{- end}}
 
 #### 📦 My most popular repos
-{{range popularRepos "x1-xh" 5 | chunk 5 | first}}
+{{range popularRepos "x1-xh" 3 | chunk 3 | first}}
 - [`{{.Name}}`]({{.URL}}) - _{{.Description}}_ **({{.Stargazers}}⭐)**
 {{- end}}
 
