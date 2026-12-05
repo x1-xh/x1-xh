@@ -31,8 +31,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
+- [**fix(mesheryctl): reject extra arguments to completion command**](https://github.com/meshery/meshery/pull/25073) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(mesheryctl): preserve fractional QPS in perf result output**](https://github.com/meshery/meshery/pull/25061) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(server): omit empty namespace and honor patternId in MeshSync resources summary**](https://github.com/x1-xh/meshery/pull/1) on [`meshery`](https://github.com/x1-xh/meshery) **(1 day ago)**
-- [**fix(server): scope MeshSync resources summary namespaces**](https://github.com/meshery/meshery/pull/24998) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
