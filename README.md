@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
+- [**fix(models): restore relationship selector kinds reverted by model sync**](https://github.com/meshery/meshery/pull/25118) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**[mesheryctl] Show missing perf latency percentiles as N/A**](https://github.com/meshery/meshery/pull/25114) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(mesheryctl): reject extra args to completion command**](https://github.com/meshery/meshery/pull/25073) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(mesheryctl): preserve fractional QPS in perf result output**](https://github.com/meshery/meshery/pull/25061) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(server): omit empty namespace and honor patternId in MeshSync resources summary**](https://github.com/x1-xh/meshery/pull/1) on [`meshery`](https://github.com/x1-xh/meshery) **(2 days ago)**
 
 
