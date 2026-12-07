@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
+- [**fix(mesheryctl): stop design apply spinner when the request fails**](https://github.com/meshery/meshery/pull/25165) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(models): restore relationship selector kinds reverted by model sync**](https://github.com/meshery/meshery/pull/25118) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 - [**[mesheryctl] Show missing perf latency percentiles as N/A**](https://github.com/meshery/meshery/pull/25114) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(mesheryctl): reject extra args to completion command**](https://github.com/meshery/meshery/pull/25073) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
 
 
