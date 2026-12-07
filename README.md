@@ -12,9 +12,9 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(today)**
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
-- [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(3 days ago)**
+- [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(1 day ago)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(2 days ago)**
+- [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(4 days ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(1 month ago)**
 - [`cortex`](https://github.com/x1-xh/cortex) - _open-source runtime for autonomous AI workers_ **(1 month ago)**
 
@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(models): restore relationship selector kinds reverted by model sync**](https://github.com/meshery/meshery/pull/25118) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**[mesheryctl] Show missing perf latency percentiles as N/A**](https://github.com/meshery/meshery/pull/25114) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(mesheryctl): reject extra args to completion command**](https://github.com/meshery/meshery/pull/25073) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(models): restore relationship selector kinds reverted by model sync**](https://github.com/meshery/meshery/pull/25118) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**[mesheryctl] Show missing perf latency percentiles as N/A**](https://github.com/meshery/meshery/pull/25114) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(mesheryctl): reject extra args to completion command**](https://github.com/meshery/meshery/pull/25073) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
 
 
