@@ -13,8 +13,8 @@ A student who likes coding and gaming!
 #### 🏗️ What I've been working on
 
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(today)**
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
-- [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(5 days ago)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
+- [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(6 days ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(1 month ago)**
 - [`cortex`](https://github.com/x1-xh/cortex) - _open-source runtime for autonomous AI workers_ **(1 month ago)**
 
@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(evals): keep tiny result costs visible in usage summary**](https://github.com/traceroot-ai/traceroot/pull/3700) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(today)**
-- [**fix(ui): return placeholder from formatDate for invalid timestamps**](https://github.com/traceroot-ai/traceroot/pull/3697) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(today)**
-- [**fix(ui): give performance upload buttons distinct accessible names**](https://github.com/meshery/meshery/pull/25260) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(evals): keep tiny result costs visible in usage summary**](https://github.com/traceroot-ai/traceroot/pull/3700) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(1 day ago)**
+- [**fix(ui): return placeholder from formatDate for invalid timestamps**](https://github.com/traceroot-ai/traceroot/pull/3697) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(1 day ago)**
+- [**fix(ui): give performance upload buttons distinct accessible names**](https://github.com/meshery/meshery/pull/25260) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
