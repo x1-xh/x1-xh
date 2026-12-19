@@ -12,7 +12,7 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(4 days ago)**
+- [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(5 days ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(1 week ago)**
 - [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 week ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,7 +26,7 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**feat(app): optionally keep running when Cmd+Q is pressed**](https://github.com/vorssaint/vorssaint-utils/pull/4994) on [`vorssaint-utils`](https://github.com/vorssaint/vorssaint-utils) **(6 days ago)**
+- [**feat(app): optionally keep running when Cmd+Q is pressed**](https://github.com/vorssaint/vorssaint-utils/pull/4994) on [`vorssaint-utils`](https://github.com/vorssaint/vorssaint-utils) **(1 week ago)**
 - [**fix(ui): stop saving HTTP error pages as CSV templates in registry import**](https://github.com/meshery/meshery/pull/25305) on [`meshery`](https://github.com/meshery/meshery) **(1 week ago)**
 - [**fix(evals): keep tiny result costs visible in usage summary**](https://github.com/traceroot-ai/traceroot/pull/3700) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(1 week ago)**
 
