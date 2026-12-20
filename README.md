@@ -12,9 +12,9 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(6 days ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(1 week ago)**
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 week ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
 - [`cortex`](https://github.com/x1-xh/cortex) - _open-source runtime for autonomous AI workers_ **(2 months ago)**
 
@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(mesheryctl): write completion scripts to cmd.OutOrStdout and correct fresh-shell setup docs**](https://github.com/meshery/meshery/pull/26222) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**feat(app): optionally keep running when Cmd+Q is pressed**](https://github.com/vorssaint/vorssaint-utils/pull/4994) on [`vorssaint-utils`](https://github.com/vorssaint/vorssaint-utils) **(1 week ago)**
-- [**fix(ui): stop saving HTTP error pages as CSV templates in registry import**](https://github.com/meshery/meshery/pull/25305) on [`meshery`](https://github.com/meshery/meshery) **(1 week ago)**
+- [**fix(ui): give registry trees distinct accessible names**](https://github.com/meshery/meshery/pull/26234) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): drop redundant aria-label from Import Filter button**](https://github.com/meshery/meshery/pull/26233) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(mesheryctl): honor cmd.SetOut in completion and fix zsh/fish setup steps**](https://github.com/meshery/meshery/pull/26222) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 
 
