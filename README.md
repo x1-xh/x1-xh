@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
+- [**fix(mesheryctl): write completion scripts to cmd.OutOrStdout and correct fresh-shell setup docs**](https://github.com/meshery/meshery/pull/26222) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**feat(app): optionally keep running when Cmd+Q is pressed**](https://github.com/vorssaint/vorssaint-utils/pull/4994) on [`vorssaint-utils`](https://github.com/vorssaint/vorssaint-utils) **(1 week ago)**
 - [**fix(ui): stop saving HTTP error pages as CSV templates in registry import**](https://github.com/meshery/meshery/pull/25305) on [`meshery`](https://github.com/meshery/meshery) **(1 week ago)**
-- [**fix(evals): keep tiny result costs visible in usage summary**](https://github.com/traceroot-ai/traceroot/pull/3700) on [`traceroot`](https://github.com/traceroot-ai/traceroot) **(1 week ago)**
 
 
