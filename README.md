@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): give registry trees distinct accessible names**](https://github.com/meshery/meshery/pull/26234) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(ui): drop redundant aria-label from Import Filter button**](https://github.com/meshery/meshery/pull/26233) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(mesheryctl): honor cmd.SetOut in completion and fix zsh/fish setup steps**](https://github.com/meshery/meshery/pull/26222) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): give Services "View all" ports button a per-service accessible name**](https://github.com/meshery/meshery/pull/26280) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): read Atom alternate links in Latest Blogs widget**](https://github.com/meshery/meshery/pull/26279) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): escape telemetry fallback legend labels and keep empty set distinct**](https://github.com/meshery/meshery/pull/26278) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 
 
