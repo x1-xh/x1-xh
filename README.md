@@ -12,7 +12,7 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(1 week ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(1 week ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): give Services "View all" ports button a per-service accessible name**](https://github.com/meshery/meshery/pull/26280) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(ui): read Atom alternate links in Latest Blogs widget**](https://github.com/meshery/meshery/pull/26279) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(ui): escape telemetry fallback legend labels and keep empty set distinct**](https://github.com/meshery/meshery/pull/26278) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): give Services "View all" ports button a per-service accessible name**](https://github.com/meshery/meshery/pull/26280) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): read Atom alternate links in Latest Blogs widget**](https://github.com/meshery/meshery/pull/26279) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): escape telemetry fallback legend labels and keep empty set distinct**](https://github.com/meshery/meshery/pull/26278) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
