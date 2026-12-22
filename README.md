@@ -26,7 +26,7 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): remove Namespace column and view from cluster-scoped IngressClass and MutatingWebhookConfiguration tables**](https://github.com/meshery/meshery/pull/26463) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): remove Namespace references from IngressClass and MutatingWebhookConfiguration tables**](https://github.com/meshery/meshery/pull/26463) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(ui): remove blank Namespace column from RuntimeClass and PriorityClass tables**](https://github.com/meshery/meshery/pull/26456) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(mesheryctl): print an empty list for perf result and profile with -o json/yaml**](https://github.com/meshery/meshery/pull/26446) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 
