@@ -12,7 +12,7 @@ A student who likes coding and gaming!
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(1 week ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(1 week ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,8 +26,8 @@ A student who likes coding and gaming!
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): remove Namespace references from IngressClass and MutatingWebhookConfiguration tables**](https://github.com/meshery/meshery/pull/26463) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(ui): remove blank Namespace column from RuntimeClass and PriorityClass tables**](https://github.com/meshery/meshery/pull/26456) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(mesheryctl): print an empty list for perf result and profile with -o json/yaml**](https://github.com/meshery/meshery/pull/26446) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): remove Namespace references from IngressClass and MutatingWebhookConfiguration tables**](https://github.com/meshery/meshery/pull/26463) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): remove blank Namespace column from RuntimeClass and PriorityClass tables**](https://github.com/meshery/meshery/pull/26456) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(mesheryctl): print an empty list for perf result and profile with -o json/yaml**](https://github.com/meshery/meshery/pull/26446) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
