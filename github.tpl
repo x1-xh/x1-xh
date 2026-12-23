@@ -1,6 +1,6 @@
-### hi im param
+### hey, param here.
 
-A student who likes coding and gaming!
+student. i build random stuff and ship it before it's ready :)
 
 <!-- SHOWCASE_START -->
 <!-- SHOWCASE_END -->
