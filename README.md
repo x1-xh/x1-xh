@@ -1,6 +1,8 @@
-### hi im param
+### hey, param here.
 
-A student who likes coding and gaming!
+student. i like coding and gaming. a lot.
+
+i build random stuff, ship it before it's ready, and then fix it in public. here's the latest :)
 
 <!-- SHOWCASE_START -->
 #### 🌟 Showcase
