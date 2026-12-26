@@ -12,7 +12,7 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(1 week ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(2 weeks ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,8 +26,8 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🔨 My recent pull requests
 
-- [**fix(mesheryctl): show N/A for zero timestamps in FormatTime**](https://github.com/meshery/meshery/pull/26847) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(mesheryctl): zero-pad timestamps in filter list output**](https://github.com/meshery/meshery/pull/26846) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(mesheryctl): skip localhost rewrite prompt for loopback IP endpoints on system start**](https://github.com/meshery/meshery/pull/26767) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): give notification actions button an accessible name and unique ids**](https://github.com/meshery/meshery/pull/26930) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): add accessible names to design form icon buttons**](https://github.com/meshery/meshery/pull/26929) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(mesheryctl): show N/A for zero-value timestamps in list output**](https://github.com/meshery/meshery/pull/26847) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
