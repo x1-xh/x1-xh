@@ -26,8 +26,8 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🔨 My recent pull requests
 
+- [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(ui): add accessible name to multi-select toolbar clear button**](https://github.com/meshery/meshery/pull/26992) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(ui): give notification actions button an accessible name and unique ids**](https://github.com/meshery/meshery/pull/26930) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(ui): add accessible names to design form icon buttons**](https://github.com/meshery/meshery/pull/26929) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(mesheryctl): show N/A for zero-value timestamps in list output**](https://github.com/meshery/meshery/pull/26847) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
 
 
