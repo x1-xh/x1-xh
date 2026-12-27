@@ -12,7 +12,7 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(today)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(1 week ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(2 weeks ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,8 +26,8 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(ui): add accessible name to multi-select toolbar clear button**](https://github.com/meshery/meshery/pull/26992) on [`meshery`](https://github.com/meshery/meshery) **(today)**
-- [**fix(ui): give notification actions button an accessible name and unique ids**](https://github.com/meshery/meshery/pull/26930) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): add accessible name to multi-select toolbar clear button**](https://github.com/meshery/meshery/pull/26992) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
+- [**fix(ui): give notification actions button an accessible name and unique ids**](https://github.com/meshery/meshery/pull/26930) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
 
 
