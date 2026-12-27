@@ -26,8 +26,8 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🔨 My recent pull requests
 
+- [**fix(ui): make Copy Link work over HTTP and report failed copies**](https://github.com/meshery/meshery/pull/27170) on [`meshery`](https://github.com/meshery/meshery) **(today)**
+- [**fix(mesheryctl): preserve search terms in perf and filter list requests**](https://github.com/meshery/meshery/pull/27164) on [`meshery`](https://github.com/meshery/meshery) **(today)**
 - [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(ui): add accessible name to multi-select toolbar clear button**](https://github.com/meshery/meshery/pull/26992) on [`meshery`](https://github.com/meshery/meshery) **(1 day ago)**
-- [**fix(ui): give notification actions button an accessible name and unique ids**](https://github.com/meshery/meshery/pull/26930) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
 
 
