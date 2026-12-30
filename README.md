@@ -12,7 +12,7 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🏗️ What I've been working on
 
-- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(1 day ago)**
+- [`meshery`](https://github.com/meshery/meshery) - _Meshery, the cloud native manager_ **(2 days ago)**
 - [`x1-xh.github.io`](https://github.com/x1-xh/x1-xh.github.io) - __ **(2 weeks ago)**
 - [`advent-of-code-2026`](https://github.com/x1-xh/advent-of-code-2026) - _solutions for advent of code '26_ **(2 weeks ago)**
 - [`kaelix`](https://github.com/clustralabs/kaelix) - _self hostable alternative to vercel/render/fly.io etc._ **(2 months ago)**
@@ -26,8 +26,8 @@ student. i build random stuff and ship it before it's ready :)
 
 #### 🔨 My recent pull requests
 
-- [**fix(ui): make Copy Link reliable in the Info modal and connections menu**](https://github.com/meshery/meshery/pull/27170) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
-- [**fix(mesheryctl): send perf and filter search terms to the server exactly as typed**](https://github.com/meshery/meshery/pull/27164) on [`meshery`](https://github.com/meshery/meshery) **(2 days ago)**
-- [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(3 days ago)**
+- [**fix(ui): make Copy Link reliable in the Info modal and connections menu**](https://github.com/meshery/meshery/pull/27170) on [`meshery`](https://github.com/meshery/meshery) **(3 days ago)**
+- [**fix(mesheryctl): send perf and filter search terms to the server exactly as typed**](https://github.com/meshery/meshery/pull/27164) on [`meshery`](https://github.com/meshery/meshery) **(3 days ago)**
+- [**fix(ui): name HoneyComb sort button state and test its accessibility**](https://github.com/meshery/meshery/pull/26994) on [`meshery`](https://github.com/meshery/meshery) **(4 days ago)**
 
 
